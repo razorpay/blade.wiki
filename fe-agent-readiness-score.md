@@ -10,35 +10,31 @@ _Last scored: 2026-05-06_
 | ---------------- | ----- | -------- | ------ | ------------- |
 | Context          | 9     | /40      | 22.5%  | Needs Work    |
 | Codebase Quality | 5     | /40      | 12.5%  | Needs Work    |
-| Testing          | 20    | /40      | 50.0%  | Needs Work    |
-| **Aggregate**    | **34**| **/120** | **28.3%** | **Needs Work** |
-
----
+| Testing          | 25    | /40      | 62.5%  | Needs Work    |
+| **Aggregate**    | **39**| **/120** | **32.5%** | **Needs Work** |
 
 ## Sub-criterion Breakdown
 
-| #   | Sub-criterion         | Score | Max  | Key Evidence |
-| --- | --------------------- | ----- | ---- | ------------ |
-| C1  | AGENTS.md & CLAUDE.md | 0     | /20  | Neither `AGENTS.md` nor `CLAUDE.md` exists at the repo root. Run `/fe-agent-ready:init` to generate these files with runnable command hints. |
-| C2  | Skills                | 9     | /20  | 9 valid skills found (all have `SKILL.md`): `create-draft-pr`, `migrate-to-svelte`, `review-changes`, `review-component`, `update-component`, `verify-with-browser`, `write-api-decision`, `write-biweekly-announcement`, `write-unit-tests`. Missing required skills: `devstack`, `ui-review`, `code-security`. Run `/fe-agent-ready:init` to add the missing skills. |
-| Q1  | Agentic Reviews       | 0     | /20  | No `.github/workflows/rcore-integration.yml`, no devstack auto-deploy workflow, and no `ai_pr_reviewer_config.toml`. Onboard this repo to Slash PR Reviewer to gain automated AI reviews on PRs. |
-| Q2  | Navigation Guidelines | 5     | /5   | Skill files contain concrete, repo-specific guidance: `update-component` and `review-component` reference exact paths like `packages/blade/src/components/<ComponentName>/` and `packages/blade-mcp/knowledgebase/components/<ComponentName>.md`. |
-| Q3  | Blade Coverage        | 0     | /15  | `razorpay/blade` is the Blade design system itself — not a consumer project tracked in PostHog analytics. Blade coverage is N/A for this repo. |
-| T1  | UT Coverage           | 20    | /20  | Unit tests exist. `jest.web.config.js` enforces `coverageThreshold` of **75%** for branches, functions, lines, and statements — exceeds both the 50% and 70% thresholds. |
-| T2  | E2E Coverage          | 0     | /20  | No `flow-explorer.html`, no `cypress.config.*`, no `playwright.config.*`, no `e2e/` or `cypress/` directories, no E2E spec files. The repo uses Storybook interaction tests (via `@storybook/test-runner`) but these are component-level, not user-journey E2E flows. Add E2E tests for user journeys. |
-
----
+| #   | Sub-criterion         | Score | Max | Key Evidence |
+| --- | --------------------- | ----- | --- | ------------ |
+| C1  | AGENTS.md & CLAUDE.md | 0     | /20 | Neither `AGENTS.md` nor `CLAUDE.md` exists at the repo root. Run `/fe-agent-ready:init` to generate these files and unlock full agent context. |
+| C2  | Skills                | 9     | /20 | 9 valid skills found in `.claude/skills/` and `.agents/skills/` (create-draft-pr, migrate-to-svelte, review-changes, review-component, update-component, verify-with-browser, write-api-decision, write-biweekly-announcement, write-unit-tests). Missing required skills: `devstack`, `ui-review`, `code-security`. Run `/fe-agent-ready:init` to scaffold missing skill stubs. |
+| Q1  | Agentic Reviews       | 0     | /20 | No `.github/workflows/rcore-integration.yml`, no devstack auto-deploy workflow, no `ai_pr_reviewer_config.toml`. Onboard the repo to Slash PR Reviewer to gain automated PR review (+10) and consider adding `ai_pr_reviewer_config.toml` with custom guidelines (+5). |
+| Q2  | Navigation Guidelines | 5     | /5  | Multiple skill files contain concrete, repo-specific structure guidance — e.g., `packages/blade/src/components/<ComponentName>/`, `packages/blade-core/src/utils`, `__tests__` conventions. |
+| Q3  | Blade Coverage        | 0     | /15 | N/A — `razorpay/blade` IS the Blade design system; it does not consume Blade. Blade coverage scoring is not applicable to this repo. |
+| T1  | UT Coverage           | 20    | /20 | Jest tests exist across all packages. Coverage from latest CI run: Statements **80.91%**, Lines **81.88%**. Excellent coverage exceeding the 70% threshold. |
+| T2  | E2E Coverage          | 5     | /20 | Storybook interaction tests (`*.test.stories.tsx`) via `test-storybook` + Playwright exist but cover only 14/88 components (~15.9%). E2E infrastructure is set up (+5), but coverage is below 50%. Add interaction tests for more components to improve score. |
 
 ## Recommendations
 
-**Critical** (biggest score impact):
-- **Add `AGENTS.md` / `CLAUDE.md`** (+up to 10 pts): Run `/fe-agent-ready:init` to generate both files symlinked to each other with runnable commands for tests, dev-server, lint, and typecheck.
-- **Onboard to rCore integration** (+10 pts): Add `.github/workflows/rcore-integration.yml` to enable automated Slash PR Reviewer checks on every PR.
+### Critical (biggest score impact)
+- **Add `AGENTS.md` / `CLAUDE.md`** (+up to 10 pts): Run `/fe-agent-ready:init` to create `AGENTS.md` at the repo root with runnable commands for dev-server, tests, lint, and typecheck. This is the single highest-impact action (0→20 for C1).
+- **Onboard to Slash PR Reviewer** (+10 pts for Q1): Add `.github/workflows/rcore-integration.yml`.
 
-**High** (significant score impact):
-- **Add missing required skills** (+10 pts): Add `devstack`, `ui-review`, and `code-security` skills. Run `/fe-agent-ready:init` to scaffold them.
-- **Add E2E tests** (+up to 20 pts): No E2E coverage exists. Introduce Playwright/Cypress for user-journey-level tests and a `playwright.config.*` or `cypress.config.*` at the repo root.
+### High
+- **Add missing required skills** (+10 pts for C2 if all 3 added): Create `devstack`, `ui-review`, and `code-security` skill directories under `.claude/skills/` with `SKILL.md` files. Currently only 9/20 due to missing required skills.
+- **Expand E2E / interaction test coverage** (+up to 15 pts for T2): Currently 15.9% (14/88 components tested). Adding interaction tests for 36+ more components crosses the 50% threshold (+5 pts) and 80+ components crosses 90% (+10 pts).
 
-**Medium** (moderate score impact):
-- **Add `ai_pr_reviewer_config.toml`** (+5 pts): Configure custom PR review guidelines after onboarding to Slash PR Reviewer.
-- **Enable devstack auto-deploy** (+5 pts): Add a GitHub Actions workflow that auto-deploys PRs to devstack for preview environments.
+### Medium
+- **Add `ai_pr_reviewer_config.toml`** (+5 pts for Q1): Once rCore integration is in place, customize PR review guidelines for the Blade design system.
+- **Add devstack auto-deploy workflow** (+5 pts for Q1): Configure a workflow to auto-deploy PRs to devstack for previewing component changes.
