@@ -24,8 +24,8 @@ _Last scored: 2026-05-06_
 | Q1  | Agentic Reviews       | 0     | /20  | No `rcore-integration.yml`, no devstack auto-deploy workflow, no `ai_pr_reviewer_config.toml`. Existing workflows: `blade-validate.yml`, `blade-chromatic.yml`, `blade-interaction-tests.yml`, etc. Onboard repo to Slash PR Reviewer to gain up to +15 points. |
 | Q2  | Navigation Guidelines | 5     | /5   | Skills contain concrete repo-structure guidance: `packages/blade/src/components` folder references, `__tests__` directory layout, component file structure conventions (e.g., `update-component`, `write-unit-tests`, `migrate-to-svelte` skills). |
 | Q3  | Blade Coverage        | 0     | /15  | `razorpay/blade` is the design system itself — not a consumer project. Not in the consumer projects map. Blade coverage metric is N/A for this repo. |
-| T1  | UT Coverage           | 20    | /20  | 2,319 test files found. Coverage from latest CI (PR #3369): Statements 80.91%, Branches 67.78%, Functions 79.64%, Lines 81.88%. All UT conditions satisfied (exists +5, >50% +5, >70% +10). |
-| T2  | E2E Coverage          | 0     | /20  | No `cypress.config.*`, `playwright.config.*`, `cypress/`, or `e2e/` directories found. 15 Storybook interaction test files (`.test.stories.tsx`) via `blade-interaction-tests.yml` exist but don't match E2E detection patterns. Consider adding dedicated Playwright/Cypress E2E tests for key integration scenarios. |
+| T1  | UT Coverage           | 20    | /20  | 2,319 test files found. `jest.web.config.js` enforces 75% coverage threshold (branches/functions/lines/statements). CI runs sharded tests across 4 parallel workers with coverage upload. All UT conditions satisfied (exists +5, >50% +5, >70% +10). |
+| T2  | E2E Coverage          | 0     | /20  | No `cypress.config.*`, `playwright.config.*`, `cypress/`, or `e2e/` directories found. Storybook interaction tests exist via `blade-interaction-tests.yml` (Chromatic) but don't match E2E detection patterns. Consider adding dedicated Playwright/Cypress E2E tests for key integration scenarios. |
 
 ---
 
@@ -44,4 +44,4 @@ _Last scored: 2026-05-06_
 ### Medium
 
 - **Add devstack auto-deploy workflow** (+5 pts for Q1): Add a GitHub Actions workflow that auto-deploys PRs to devstack for preview.
-
+- **Migrate blade coverage** from Figma plugin to PostHog consumer tracking if applicable as a consumer metric.
