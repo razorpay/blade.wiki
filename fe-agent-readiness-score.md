@@ -19,13 +19,13 @@ _Last scored: 2026-05-06_
 
 | #   | Sub-criterion         | Score | Max  | Key Evidence |
 |-----|-----------------------|-------|------|--------------|
-| C1  | AGENTS.md & CLAUDE.md | 0     | /20  | Neither `AGENTS.md` nor `CLAUDE.md` exist at repo root. Run `/fe-agent-ready:init` to generate them with runnable command hints for tests, dev-server, lint, and typecheck. |
-| C2  | Skills                | 9     | /20  | 9 valid skills found (all have `SKILL.md`): `create-draft-pr`, `migrate-to-svelte`, `review-changes`, `review-component`, `update-component`, `verify-with-browser`, `write-api-decision`, `write-biweekly-announcement`, `write-unit-tests`. Missing required skills: `devstack`, `ui-review`, `code-security`. Run `/fe-agent-ready:init` to add missing skills. |
-| Q1  | Agentic Reviews       | 0     | /20  | No `rcore-integration.yml`, no devstack auto-deploy workflow, no `ai_pr_reviewer_config.toml`. Onboard repo to Slash PR Reviewer to gain +15 points here. |
+| C1  | AGENTS.md & CLAUDE.md | 0     | /20  | Neither `AGENTS.md` nor `CLAUDE.md` exist at repo root. No runnable command hints for test/dev/lint/typecheck. Run `/fe-agent-ready:init` to generate both files, symlinked to each other, with necessary commands. |
+| C2  | Skills                | 9     | /20  | 9 valid skills found (all have `SKILL.md`): `create-draft-pr`, `migrate-to-svelte`, `review-changes`, `review-component`, `update-component`, `verify-with-browser`, `write-api-decision`, `write-biweekly-announcement`, `write-unit-tests`. Missing required skills: `devstack`, `ui-review`, `code-security`. Run `/fe-agent-ready:init` to add missing required skills. |
+| Q1  | Agentic Reviews       | 0     | /20  | No `rcore-integration.yml`, no devstack auto-deploy workflow, no `ai_pr_reviewer_config.toml`. Existing workflows: `blade-validate.yml`, `blade-chromatic.yml`, `blade-interaction-tests.yml`, etc. Onboard repo to Slash PR Reviewer to gain up to +15 points. |
 | Q2  | Navigation Guidelines | 0     | /5   | No `CLAUDE.md` or `AGENTS.md` for codebase navigation. Skills are workflow-specific (component review checklist, svelte migration) — not general codebase architecture guidance. Run `/fe-agent-ready:init` to generate navigation docs. |
-| Q3  | Blade Coverage        | 0     | /15  | `razorpay/blade` is the design system itself — not a consumer project. No applicable PostHog domain in the consumer projects map. N/A for this repo. |
-| T1  | UT Coverage           | 20    | /20  | Jest test files found across `packages/blade`, `packages/blade-core`, `packages/blade-mcp`. `jest.web.config.js` enforces `coverageThreshold` of 75% (branches, functions, lines, statements). CI runs tests with `--coverage` flag. Coverage >= 75% — all conditions satisfied. |
-| T2  | E2E Coverage          | 0     | /20  | No E2E spec files found (`*/e2e/*.spec.*`, `*/playwright/*.spec.*`, `*/cypress/*.spec.*`, `*.e2e.ts`). Storybook interaction tests (`.test.stories.tsx`) exist and use Playwright via Chromatic, but don't match E2E file patterns. |
+| Q3  | Blade Coverage        | 0     | /15  | `razorpay/blade` is the design system itself — not a consumer project. Not in the consumer projects map. Blade coverage metric is N/A for this repo. |
+| T1  | UT Coverage           | 20    | /20  | 2,319 test files found. `jest.web.config.js` enforces `coverageThreshold` of 75% (branches, functions, lines, statements). Actual coverage from latest PR (#3369): Statements 80.91%, Branches 67.78%, Functions 79.64%, Lines 81.88%. All UT conditions satisfied (exists, >50%, >70%). |
+| T2  | E2E Coverage          | 0     | /20  | No `cypress.config.*`, `playwright.config.*`, `cypress/`, or `e2e/` directories found. No `flow-explorer.html`. Note: 15 Storybook interaction test files (`.test.stories.tsx`) exist via `blade-interaction-tests.yml` CI, but don't match E2E detection patterns. Consider adding dedicated Playwright/Cypress E2E tests. |
 
 ---
 
@@ -33,15 +33,16 @@ _Last scored: 2026-05-06_
 
 ### Critical (biggest score impact)
 
-- **Add `AGENTS.md` and `CLAUDE.md`** (+up to 10 pts): Run `/fe-agent-ready:init` to generate both files, symlinked to each other, with runnable commands for test/lint/typecheck/dev. Currently missing — **0/20 for C1**.
-- **Onboard to Slash PR Reviewer** (+up to 15 pts): Add `.github/workflows/rcore-integration.yml` for automated AI PR reviews, and configure `ai_pr_reviewer_config.toml` with custom guidelines. Currently **0/20 for Q1**.
+- **Add `AGENTS.md` and `CLAUDE.md`** (+up to 10 pts for C1): Run `/fe-agent-ready:init` to generate both files, symlinked to each other, with runnable commands for test/lint/typecheck/dev. Currently missing — **0/20 for C1**.
+- **Onboard to Slash PR Reviewer** (+up to 15 pts for Q1): Add `.github/workflows/rcore-integration.yml` for automated AI PR reviews, and configure `ai_pr_reviewer_config.toml` with custom guidelines. Currently **0/20 for Q1**.
 
 ### High
 
-- **Add missing required skills** (+10 pts for C2): Add `devstack`, `ui-review`, and `code-security` skills with valid `SKILL.md` files to unlock the full skill bonus.
-- **Add E2E tests** (+up to 20 pts): No dedicated E2E spec files exist. Add Playwright E2E specs for key consumer integration scenarios.
+- **Add missing required skills** (+up to +10 for C2): Add `devstack`, `ui-review`, and `code-security` skills with valid `SKILL.md` files to unlock full skill bonus. Run `/fe-agent-ready:init`.
+- **Add E2E tests** (+up to 20 pts for T2): No dedicated E2E spec files exist. Add Playwright E2E specs (with `playwright.config.*` or `cypress.config.*`) for key integration flows.
 
 ### Medium
 
 - **Add navigation guidelines** (+5 pts for Q2): `CLAUDE.md`/`AGENTS.md` should contain repo structure guidance (monorepo layout, package responsibilities, key file locations). Run `/fe-agent-ready:init`.
-- **Add devstack auto-deploy workflow** (+5 pts for Q1): Add a GitHub Actions workflow that deploys PRs to devstack for preview.
+- **Add devstack auto-deploy workflow** (+5 pts for Q1): Add a GitHub Actions workflow that auto-deploys PRs to devstack for preview.
+
