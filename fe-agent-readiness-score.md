@@ -6,26 +6,26 @@ _Last scored: 2026-05-06_
 
 ## Score Summary
 
-| Pillar           | Score | /Max     | %       | Band         |
-|------------------|-------|----------|---------|--------------|
-| Context          | 9     | /40      | 22.5%   | Needs Work   |
-| Codebase Quality | 5     | /40      | 12.5%   | Needs Work   |
-| Testing          | 20    | /40      | 50.0%   | Needs Work   |
+| Pillar           | Score | /Max     | %      | Band          |
+| ---------------- | ----- | -------- | ------ | ------------- |
+| Context          | 9     | /40      | 22.5%  | Needs Work    |
+| Codebase Quality | 5     | /40      | 12.5%  | Needs Work    |
+| Testing          | 20    | /40      | 50.0%  | Needs Work    |
 | **Aggregate**    | **34**| **/120** | **28.3%** | **Needs Work** |
 
 ---
 
 ## Sub-criterion Breakdown
 
-| #   | Sub-criterion         | Score | Max  | Key Evidence |
-|-----|-----------------------|-------|------|--------------|
-| C1  | AGENTS.md & CLAUDE.md | 0     | /20  | Neither `AGENTS.md` nor `CLAUDE.md` exist at repo root. No runnable command hints found. Run `/fe-agent-ready:init` to generate both files, symlinked to each other, with necessary commands for test/lint/typecheck/dev. |
-| C2  | Skills                | 9     | /20  | 9 valid skills (all have `SKILL.md`): `create-draft-pr`, `migrate-to-svelte`, `review-changes`, `review-component`, `update-component`, `verify-with-browser`, `write-api-decision`, `write-biweekly-announcement`, `write-unit-tests`. Missing required skills: `devstack`, `ui-review`, `code-security`. Run `/fe-agent-ready:init` to add required skills. |
-| Q1  | Agentic Reviews       | 0     | /20  | No `rcore-integration.yml`, no devstack auto-deploy workflow, no `ai_pr_reviewer_config.toml`. Existing workflows: `blade-validate.yml`, `blade-chromatic.yml`, `blade-interaction-tests.yml`, etc. Onboard repo to Slash PR Reviewer to gain up to +15 points. |
-| Q2  | Navigation Guidelines | 5     | /5   | Skills contain concrete repo-structure guidance: `packages/blade/src/components` folder references, `__tests__` directory layout, component file structure conventions (e.g., `update-component`, `write-unit-tests`, `migrate-to-svelte` skills). |
-| Q3  | Blade Coverage        | 0     | /15  | `razorpay/blade` is the design system itself — not a consumer project. Not in the consumer projects map. Blade coverage metric is N/A for this repo. |
-| T1  | UT Coverage           | 20    | /20  | 2,319 test files found. `jest.web.config.js` enforces 75% coverage threshold (branches/functions/lines/statements). CI runs sharded tests across 4 parallel workers with coverage upload. All UT conditions satisfied (exists +5, >50% +5, >70% +10). |
-| T2  | E2E Coverage          | 0     | /20  | No `cypress.config.*`, `playwright.config.*`, `cypress/`, or `e2e/` directories found. Storybook interaction tests exist via `blade-interaction-tests.yml` (Chromatic) but don't match E2E detection patterns. Consider adding dedicated Playwright/Cypress E2E tests for key integration scenarios. |
+| #   | Sub-criterion         | Score | Max | Key Evidence |
+| --- | --------------------- | ----- | --- | ------------ |
+| C1  | AGENTS.md & CLAUDE.md | 0     | /20 | Neither `AGENTS.md` nor `CLAUDE.md` exists at repo root. No runnable command hints found. Run `/fe-agent-ready:init` to generate both files, symlinked to each other, with necessary commands for test/lint/typecheck/dev. |
+| C2  | Skills                | 9     | /20 | 9 valid skills (all have `SKILL.md`): `create-draft-pr`, `migrate-to-svelte`, `review-changes`, `review-component`, `update-component`, `verify-with-browser`, `write-api-decision`, `write-biweekly-announcement`, `write-unit-tests`. Missing required skills: `devstack`, `ui-review`, `code-security`. Run `/fe-agent-ready:init` to add required skills. |
+| Q1  | Agentic Reviews       | 0     | /20 | No `rcore-integration.yml`, no devstack auto-deploy workflow, no `ai_pr_reviewer_config.toml`. Existing workflows: `blade-validate.yml`, `blade-chromatic.yml`, `blade-interaction-tests.yml`, etc. Onboard repo to Slash PR Reviewer to gain up to +15 points. |
+| Q2  | Navigation Guidelines | 5     | /5  | Skills contain concrete repo-structure guidance: `packages/blade/src/components` folder references, `__tests__` directory layout, component file structure conventions (e.g., `update-component`, `write-unit-tests`, `review-component` skills). |
+| Q3  | Blade Coverage        | 0     | /15 | `razorpay/blade` is the design system itself — not a consumer project. Not in the consumer projects map. Blade coverage metric is N/A for this repo. |
+| T1  | UT Coverage           | 20    | /20 | UTs exist (jest config + test files). Coverage from latest PR: Statements 80.91%, Lines 81.88% — above 70% threshold. CI runs sharded tests with coverage reports uploaded. All UT conditions satisfied (+5 exists, +5 >50%, +10 >70%). |
+| T2  | E2E Coverage          | 0     | /20 | No `cypress.config.*`, `playwright.config.*`, `cypress/`, or `e2e/` directories found. Storybook interaction tests exist via `blade-interaction-tests.yml` (Playwright + Chromatic, 15 `.test.stories.tsx` files) but don't match standard E2E detection patterns. Consider adding a `playwright.config.*` and structured E2E test directory. |
 
 ---
 
@@ -44,4 +44,3 @@ _Last scored: 2026-05-06_
 ### Medium
 
 - **Add devstack auto-deploy workflow** (+5 pts for Q1): Add a GitHub Actions workflow that auto-deploys PRs to devstack for preview.
-- **Migrate blade coverage** from Figma plugin to PostHog consumer tracking if applicable as a consumer metric.
