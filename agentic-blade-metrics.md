@@ -6,11 +6,11 @@
 
 | Metric                     | Value | Description of Metric                                                    |
 | -------------------------- | ----- | ------------------------------------------------------------------------ |
-| Total Number of PRs        | 5 | Total number of PRs opened in the given timespan                    |
+| Total Number of PRs        | 6 | Total number of PRs opened in the given timespan                    |
 | PRs raised (by agent)      | 1 | PRs raised by `rzp-slash` or `rzp-slash-public` user / app        |
-| PRs raised (by human)      | 4 | Total PRs minus PRs raised by agent                                 |
-| % of PRs raised (by human) | 80% | Percentage of PRs opened by human contributors              |
-| % of PRs raised (by agent) | 20% | Percentage of PRs opened by agent                      |
+| PRs raised (by human)      | 5 | Total PRs minus PRs raised by agent                                 |
+| % of PRs raised (by human) | 83% | Percentage of PRs opened by human contributors              |
+| % of PRs raised (by agent) | 17% | Percentage of PRs opened by agent                      |
 | Total PRs auto-approved    | 0% | Percentage of PRs that have the `rcore:eligible-for-auto-approval` label |
 
 ## Review Metric
