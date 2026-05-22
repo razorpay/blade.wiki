@@ -26,8 +26,8 @@
 | % of PRs raised (by human) | 100% | Percentage of PRs opened by human contributors              |
 | % of PRs raised (by agent) | 0% | Percentage of PRs opened by agent                      |
 | Total PRs auto-approved    | 0% | Percentage of PRs that have the `rcore:eligible-for-auto-approval` label |
-| Average time to merge (excl. version bumps) | 1.2d | Average time from PR creation to merge; excludes "update version" PRs |
-| Median time to merge (excl. version bumps)  | 1.0d | Median time from PR creation to merge; excludes "update version" PRs  |
+| Time to Merge (Average) | 1.2d | Average time from PR creation to merge; excludes "update version" PRs |
+| Time to Merge (Median)  | 1.0d | Median time from PR creation to merge; excludes "update version" PRs  |
 
 ### Review Metric
 
@@ -68,8 +68,8 @@ Note: excludes all comments by `changeset-bot`, `github-actions`, `codesandbox-c
 | % of PRs raised (by human) | 95% | Percentage of PRs opened by human contributors              |
 | % of PRs raised (by agent) | 5% | Percentage of PRs opened by agent                      |
 | Total PRs auto-approved    | 0% | Percentage of PRs that have the `rcore:eligible-for-auto-approval` label |
-| Average time to merge (excl. version bumps) | 4.1d | Average time from PR creation to merge; excludes "update version" PRs |
-| Median time to merge (excl. version bumps)  | 1.5d | Median time from PR creation to merge; excludes "update version" PRs  |
+| Time to Merge (Average) | 4.1d | Average time from PR creation to merge; excludes "update version" PRs |
+| Time to Merge (Median)  | 1.5d | Median time from PR creation to merge; excludes "update version" PRs  |
 
 ### Review Metric
 
@@ -110,8 +110,8 @@ Note: excludes all comments by `changeset-bot`, `github-actions`, `codesandbox-c
 | % of PRs raised (by human) | 82% | Percentage of PRs opened by human contributors              |
 | % of PRs raised (by agent) | 18% | Percentage of PRs opened by agent                      |
 | Total PRs auto-approved    | 0% | Percentage of PRs that have the `rcore:eligible-for-auto-approval` label |
-| Average time to merge (excl. version bumps) | 5.0d | Average time from PR creation to merge; excludes "update version" PRs |
-| Median time to merge (excl. version bumps)  | 3.1d | Median time from PR creation to merge; excludes "update version" PRs  |
+| Time to Merge (Average) | 5.0d | Average time from PR creation to merge; excludes "update version" PRs |
+| Time to Merge (Median)  | 3.1d | Median time from PR creation to merge; excludes "update version" PRs  |
 
 ### Review Metric
 
