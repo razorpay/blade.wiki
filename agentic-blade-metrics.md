@@ -4,9 +4,9 @@
 
 ## Last 1 Day
 
-> Agentic Blade Metrics — 2026-07-04 to 2026-07-05 (1 day)
+> Agentic Blade Metrics — 2026-07-05 to 2026-07-06 (1 day)
 
-- Timespan: Last 1 day (2026-07-04 to 2026-07-05)
+- Timespan: Last 1 day (2026-07-05 to 2026-07-06)
 
 ### Summary
 
@@ -46,9 +46,9 @@ Note: excludes all comments by `changeset-bot`, `github-actions`, `codesandbox-c
 
 ## Last 7 Days
 
-> Agentic Blade Metrics — 2026-06-28 to 2026-07-05 (7 days)
+> Agentic Blade Metrics — 2026-06-29 to 2026-07-06 (7 days)
 
-- Timespan: Last 7 days (2026-06-28 to 2026-07-05)
+- Timespan: Last 7 days (2026-06-29 to 2026-07-06)
 
 ### Summary
 
@@ -88,9 +88,9 @@ Note: excludes all comments by `changeset-bot`, `github-actions`, `codesandbox-c
 
 ## Last 30 Days
 
-> Agentic Blade Metrics — 2026-06-05 to 2026-07-05 (30 days)
+> Agentic Blade Metrics — 2026-06-06 to 2026-07-06 (30 days)
 
-- Timespan: Last 30 days (2026-06-05 to 2026-07-05)
+- Timespan: Last 30 days (2026-06-06 to 2026-07-06)
 
 ### Summary
 
@@ -104,9 +104,9 @@ Note: excludes all comments by `changeset-bot`, `github-actions`, `codesandbox-c
 
 | Metric                     | Value | Description of Metric                                                    |
 | -------------------------- | ----- | ------------------------------------------------------------------------ |
-| Total Number of PRs        | 195 | Total number of PRs opened in the given timespan                    |
+| Total Number of PRs        | 193 | Total number of PRs opened in the given timespan                    |
 | PRs raised (by agent)      | 80 | PRs raised by `rzp-slash` or `rzp-slash-public` user / app        |
-| PRs raised (by human)      | 115 | Total PRs minus PRs raised by agent                                 |
+| PRs raised (by human)      | 113 | Total PRs minus PRs raised by agent                                 |
 | % of PRs raised (by human) | 59% | Percentage of PRs opened by human contributors              |
 | % of PRs raised (by agent) | 41% | Percentage of PRs opened by agent                      |
 | Total PRs auto-approved    | 17% | Percentage of PRs that have the `✨ Agentic Merge Ready ✨` label |
