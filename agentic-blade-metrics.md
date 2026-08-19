@@ -4,30 +4,30 @@
 
 ## Last 1 Day
 
-> Agentic Blade Metrics — 2026-08-17 to 2026-08-18 (1 day)
+> Agentic Blade Metrics — 2026-08-18 to 2026-08-19 (1 day)
 
-- Timespan: Last 1 day (2026-08-17 to 2026-08-18)
+- Timespan: Last 1 day (2026-08-18 to 2026-08-19)
 
 ### Summary
 
 | Metric                                                | Value | Description of Metric                                                        |
 | ----------------------------------------------------- | ----- | ---------------------------------------------------------------------------- |
 | Metric 1: % PRs with auto-approval label              | 0% | Percentage of PRs that received the `✨ Agentic Merge Ready ✨` label |
-| Submetric 1: % of comments on PRs (by human)          | 33% | Percentage of review comments made by human contributors        |
-| Submetric 2: % comments marked as resolved (by agent) | 33% | Percentage of comments that were resolved by agent           |
+| Submetric 1: % of comments on PRs (by human)          | 100% | Percentage of review comments made by human contributors        |
+| Submetric 2: % comments marked as resolved (by agent) | 0% | Percentage of comments that were resolved by agent           |
 
 ### PRs Metric
 
 | Metric                     | Value | Description of Metric                                                    |
 | -------------------------- | ----- | ------------------------------------------------------------------------ |
-| Total Number of PRs        | 8 | Total number of PRs opened in the given timespan                    |
-| PRs raised (by agent)      | 0 | PRs raised by `rzp-slash` or `rzp-slash-public` user / app        |
-| PRs raised (by human)      | 8 | Total PRs minus PRs raised by agent                                 |
-| % of PRs raised (by human) | 100% | Percentage of PRs opened by human contributors              |
-| % of PRs raised (by agent) | 0% | Percentage of PRs opened by agent                      |
+| Total Number of PRs        | 5 | Total number of PRs opened in the given timespan                    |
+| PRs raised (by agent)      | 1 | PRs raised by `rzp-slash` or `rzp-slash-public` user / app        |
+| PRs raised (by human)      | 4 | Total PRs minus PRs raised by agent                                 |
+| % of PRs raised (by human) | 80% | Percentage of PRs opened by human contributors              |
+| % of PRs raised (by agent) | 20% | Percentage of PRs opened by agent                      |
 | Total PRs auto-approved    | 0% | Percentage of PRs that have the `✨ Agentic Merge Ready ✨` label |
-| Time to Merge (Average) | 1.1h | Average time from PR creation to merge; excludes "update version" PRs |
-| Time to Merge (Median)  | 0.6h | Median time from PR creation to merge; excludes "update version" PRs  |
+| Time to Merge (Average) | 21.6h | Average time from PR creation to merge; excludes "update version" PRs |
+| Time to Merge (Median)  | 21.6h | Median time from PR creation to merge; excludes "update version" PRs  |
 
 ### Review Metric
 
@@ -35,41 +35,41 @@ Note: excludes all comments by `changeset-bot`, `github-actions`, `codesandbox-c
 
 | Metric                                      | Value | Description of Metric                                                         |
 | ------------------------------------------- | ----- | ----------------------------------------------------------------------------- |
-| Total comments on PRs                       | 3 | Total number of review comments across all PRs in the timespan      |
-| Comments on PRs (by agent)                  | 2 | Comments by `rzp-slash`, `rzp-slash-public`, or `rzp-slash-reviewer` user/app |
-| Comments on PRs (by human)                  | 1 | Total comments minus comments made by agent                         |
-| % of comments on PRs (by human)             | 33% | Percentage of review comments made by human contributors |
-| % of comments on PRs (by agent)             | 67% | Percentage of review comments made by agent              |
-| % of comments marked as resolved (by agent) | 33% | Percentage of comments where "resolved by agent" is mentioned |
+| Total comments on PRs                       | 5 | Total number of review comments across all PRs in the timespan      |
+| Comments on PRs (by agent)                  | 0 | Comments by `rzp-slash`, `rzp-slash-public`, or `rzp-slash-reviewer` user/app |
+| Comments on PRs (by human)                  | 5 | Total comments minus comments made by agent                         |
+| % of comments on PRs (by human)             | 100% | Percentage of review comments made by human contributors |
+| % of comments on PRs (by agent)             | 0% | Percentage of review comments made by agent              |
+| % of comments marked as resolved (by agent) | 0% | Percentage of comments where "resolved by agent" is mentioned |
 
 ---
 
 ## Last 7 Days
 
-> Agentic Blade Metrics — 2026-08-11 to 2026-08-18 (7 days)
+> Agentic Blade Metrics — 2026-08-12 to 2026-08-19 (7 days)
 
-- Timespan: Last 7 days (2026-08-11 to 2026-08-18)
+- Timespan: Last 7 days (2026-08-12 to 2026-08-19)
 
 ### Summary
 
 | Metric                                                | Value | Description of Metric                                                        |
 | ----------------------------------------------------- | ----- | ---------------------------------------------------------------------------- |
-| Metric 1: % PRs with auto-approval label              | 21% | Percentage of PRs that received the `✨ Agentic Merge Ready ✨` label |
-| Submetric 1: % of comments on PRs (by human)          | 30% | Percentage of review comments made by human contributors        |
-| Submetric 2: % comments marked as resolved (by agent) | 24% | Percentage of comments that were resolved by agent           |
+| Metric 1: % PRs with auto-approval label              | 13% | Percentage of PRs that received the `✨ Agentic Merge Ready ✨` label |
+| Submetric 1: % of comments on PRs (by human)          | 32% | Percentage of review comments made by human contributors        |
+| Submetric 2: % comments marked as resolved (by agent) | 25% | Percentage of comments that were resolved by agent           |
 
 ### PRs Metric
 
 | Metric                     | Value | Description of Metric                                                    |
 | -------------------------- | ----- | ------------------------------------------------------------------------ |
 | Total Number of PRs        | 38 | Total number of PRs opened in the given timespan                    |
-| PRs raised (by agent)      | 9 | PRs raised by `rzp-slash` or `rzp-slash-public` user / app        |
-| PRs raised (by human)      | 29 | Total PRs minus PRs raised by agent                                 |
-| % of PRs raised (by human) | 76% | Percentage of PRs opened by human contributors              |
-| % of PRs raised (by agent) | 24% | Percentage of PRs opened by agent                      |
-| Total PRs auto-approved    | 21% | Percentage of PRs that have the `✨ Agentic Merge Ready ✨` label |
-| Time to Merge (Average) | 1.6d | Average time from PR creation to merge; excludes "update version" PRs |
-| Time to Merge (Median)  | 6.2h | Median time from PR creation to merge; excludes "update version" PRs  |
+| PRs raised (by agent)      | 7 | PRs raised by `rzp-slash` or `rzp-slash-public` user / app        |
+| PRs raised (by human)      | 31 | Total PRs minus PRs raised by agent                                 |
+| % of PRs raised (by human) | 82% | Percentage of PRs opened by human contributors              |
+| % of PRs raised (by agent) | 18% | Percentage of PRs opened by agent                      |
+| Total PRs auto-approved    | 13% | Percentage of PRs that have the `✨ Agentic Merge Ready ✨` label |
+| Time to Merge (Average) | 22.7h | Average time from PR creation to merge; excludes "update version" PRs |
+| Time to Merge (Median)  | 4.3h | Median time from PR creation to merge; excludes "update version" PRs  |
 
 ### Review Metric
 
@@ -77,26 +77,26 @@ Note: excludes all comments by `changeset-bot`, `github-actions`, `codesandbox-c
 
 | Metric                                      | Value | Description of Metric                                                         |
 | ------------------------------------------- | ----- | ----------------------------------------------------------------------------- |
-| Total comments on PRs                       | 82 | Total number of review comments across all PRs in the timespan      |
-| Comments on PRs (by agent)                  | 57 | Comments by `rzp-slash`, `rzp-slash-public`, or `rzp-slash-reviewer` user/app |
-| Comments on PRs (by human)                  | 25 | Total comments minus comments made by agent                         |
-| % of comments on PRs (by human)             | 30% | Percentage of review comments made by human contributors |
-| % of comments on PRs (by agent)             | 70% | Percentage of review comments made by agent              |
-| % of comments marked as resolved (by agent) | 24% | Percentage of comments where "resolved by agent" is mentioned |
+| Total comments on PRs                       | 97 | Total number of review comments across all PRs in the timespan      |
+| Comments on PRs (by agent)                  | 66 | Comments by `rzp-slash`, `rzp-slash-public`, or `rzp-slash-reviewer` user/app |
+| Comments on PRs (by human)                  | 31 | Total comments minus comments made by agent                         |
+| % of comments on PRs (by human)             | 32% | Percentage of review comments made by human contributors |
+| % of comments on PRs (by agent)             | 68% | Percentage of review comments made by agent              |
+| % of comments marked as resolved (by agent) | 25% | Percentage of comments where "resolved by agent" is mentioned |
 
 ---
 
 ## Last 30 Days
 
-> Agentic Blade Metrics — 2026-07-19 to 2026-08-18 (30 days)
+> Agentic Blade Metrics — 2026-07-20 to 2026-08-19 (30 days)
 
-- Timespan: Last 30 days (2026-07-19 to 2026-08-18)
+- Timespan: Last 30 days (2026-07-20 to 2026-08-19)
 
 ### Summary
 
 | Metric                                                | Value | Description of Metric                                                        |
 | ----------------------------------------------------- | ----- | ---------------------------------------------------------------------------- |
-| Metric 1: % PRs with auto-approval label              | 29% | Percentage of PRs that received the `✨ Agentic Merge Ready ✨` label |
+| Metric 1: % PRs with auto-approval label              | 27% | Percentage of PRs that received the `✨ Agentic Merge Ready ✨` label |
 | Submetric 1: % of comments on PRs (by human)          | 14% | Percentage of review comments made by human contributors        |
 | Submetric 2: % comments marked as resolved (by agent) | 29% | Percentage of comments that were resolved by agent           |
 
@@ -104,14 +104,14 @@ Note: excludes all comments by `changeset-bot`, `github-actions`, `codesandbox-c
 
 | Metric                     | Value | Description of Metric                                                    |
 | -------------------------- | ----- | ------------------------------------------------------------------------ |
-| Total Number of PRs        | 120 | Total number of PRs opened in the given timespan                    |
-| PRs raised (by agent)      | 45 | PRs raised by `rzp-slash` or `rzp-slash-public` user / app        |
-| PRs raised (by human)      | 75 | Total PRs minus PRs raised by agent                                 |
+| Total Number of PRs        | 125 | Total number of PRs opened in the given timespan                    |
+| PRs raised (by agent)      | 46 | PRs raised by `rzp-slash` or `rzp-slash-public` user / app        |
+| PRs raised (by human)      | 79 | Total PRs minus PRs raised by agent                                 |
 | % of PRs raised (by human) | 63% | Percentage of PRs opened by human contributors              |
-| % of PRs raised (by agent) | 38% | Percentage of PRs opened by agent                      |
-| Total PRs auto-approved    | 29% | Percentage of PRs that have the `✨ Agentic Merge Ready ✨` label |
+| % of PRs raised (by agent) | 37% | Percentage of PRs opened by agent                      |
+| Total PRs auto-approved    | 27% | Percentage of PRs that have the `✨ Agentic Merge Ready ✨` label |
 | Time to Merge (Average) | 2.6d | Average time from PR creation to merge; excludes "update version" PRs |
-| Time to Merge (Median)  | 18.8h | Median time from PR creation to merge; excludes "update version" PRs  |
+| Time to Merge (Median)  | 19.0h | Median time from PR creation to merge; excludes "update version" PRs  |
 
 ### Review Metric
 
@@ -119,9 +119,9 @@ Note: excludes all comments by `changeset-bot`, `github-actions`, `codesandbox-c
 
 | Metric                                      | Value | Description of Metric                                                         |
 | ------------------------------------------- | ----- | ----------------------------------------------------------------------------- |
-| Total comments on PRs                       | 683 | Total number of review comments across all PRs in the timespan      |
-| Comments on PRs (by agent)                  | 590 | Comments by `rzp-slash`, `rzp-slash-public`, or `rzp-slash-reviewer` user/app |
-| Comments on PRs (by human)                  | 93 | Total comments minus comments made by agent                         |
+| Total comments on PRs                       | 707 | Total number of review comments across all PRs in the timespan      |
+| Comments on PRs (by agent)                  | 608 | Comments by `rzp-slash`, `rzp-slash-public`, or `rzp-slash-reviewer` user/app |
+| Comments on PRs (by human)                  | 99 | Total comments minus comments made by agent                         |
 | % of comments on PRs (by human)             | 14% | Percentage of review comments made by human contributors |
 | % of comments on PRs (by agent)             | 86% | Percentage of review comments made by agent              |
 | % of comments marked as resolved (by agent) | 29% | Percentage of comments where "resolved by agent" is mentioned |
