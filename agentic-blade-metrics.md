@@ -4,15 +4,15 @@
 
 ## Last 1 Day
 
-> Agentic Blade Metrics — 2026-08-21 to 2026-08-22 (1 day)
+> Agentic Blade Metrics — 2026-08-22 to 2026-08-23 (1 day)
 
-- Timespan: Last 1 day (2026-08-21 to 2026-08-22)
+- Timespan: Last 1 day (2026-08-22 to 2026-08-23)
 
 ### Summary
 
 | Metric                                                | Value | Description of Metric                                                        |
 | ----------------------------------------------------- | ----- | ---------------------------------------------------------------------------- |
-| Metric 1: % PRs with auto-approval label              | 0% | Percentage of PRs that received the `✨ Agentic Merge Ready ✨` label |
+| Metric 1: % PRs with auto-approval label              | N/A | Percentage of PRs that received the `✨ Agentic Merge Ready ✨` label |
 | Submetric 1: % of comments on PRs (by human)          | N/A | Percentage of review comments made by human contributors        |
 | Submetric 2: % comments marked as resolved (by agent) | N/A | Percentage of comments that were resolved by agent           |
 
@@ -20,12 +20,12 @@
 
 | Metric                     | Value | Description of Metric                                                    |
 | -------------------------- | ----- | ------------------------------------------------------------------------ |
-| Total Number of PRs        | 2 | Total number of PRs opened in the given timespan                    |
+| Total Number of PRs        | 0 | Total number of PRs opened in the given timespan                    |
 | PRs raised (by agent)      | 0 | PRs raised by `rzp-slash` or `rzp-slash-public` user / app        |
-| PRs raised (by human)      | 2 | Total PRs minus PRs raised by agent                                 |
-| % of PRs raised (by human) | 100% | Percentage of PRs opened by human contributors              |
-| % of PRs raised (by agent) | 0% | Percentage of PRs opened by agent                      |
-| Total PRs auto-approved    | 0% | Percentage of PRs that have the `✨ Agentic Merge Ready ✨` label |
+| PRs raised (by human)      | 0 | Total PRs minus PRs raised by agent                                 |
+| % of PRs raised (by human) | N/A | Percentage of PRs opened by human contributors              |
+| % of PRs raised (by agent) | N/A | Percentage of PRs opened by agent                      |
+| Total PRs auto-approved    | N/A | Percentage of PRs that have the `✨ Agentic Merge Ready ✨` label |
 | Time to Merge (Average) | N/A | Average time from PR creation to merge; excludes "update version" PRs |
 | Time to Merge (Median)  | N/A | Median time from PR creation to merge; excludes "update version" PRs  |
 
@@ -46,9 +46,9 @@ Note: excludes all comments by `changeset-bot`, `github-actions`, `codesandbox-c
 
 ## Last 7 Days
 
-> Agentic Blade Metrics — 2026-08-15 to 2026-08-22 (7 days)
+> Agentic Blade Metrics — 2026-08-16 to 2026-08-23 (7 days)
 
-- Timespan: Last 7 days (2026-08-15 to 2026-08-22)
+- Timespan: Last 7 days (2026-08-16 to 2026-08-23)
 
 ### Summary
 
@@ -88,9 +88,9 @@ Note: excludes all comments by `changeset-bot`, `github-actions`, `codesandbox-c
 
 ## Last 30 Days
 
-> Agentic Blade Metrics — 2026-07-23 to 2026-08-22 (30 days)
+> Agentic Blade Metrics — 2026-07-24 to 2026-08-23 (30 days)
 
-- Timespan: Last 30 days (2026-07-23 to 2026-08-22)
+- Timespan: Last 30 days (2026-07-24 to 2026-08-23)
 
 ### Summary
 
@@ -110,7 +110,7 @@ Note: excludes all comments by `changeset-bot`, `github-actions`, `codesandbox-c
 | % of PRs raised (by human) | 63% | Percentage of PRs opened by human contributors              |
 | % of PRs raised (by agent) | 37% | Percentage of PRs opened by agent                      |
 | Total PRs auto-approved    | 27% | Percentage of PRs that have the `✨ Agentic Merge Ready ✨` label |
-| Time to Merge (Average) | 3.0d | Average time from PR creation to merge; excludes "update version" PRs |
+| Time to Merge (Average) | 2.9d | Average time from PR creation to merge; excludes "update version" PRs |
 | Time to Merge (Median)  | 20.5h | Median time from PR creation to merge; excludes "update version" PRs  |
 
 ### Review Metric
