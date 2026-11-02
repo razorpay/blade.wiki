@@ -4,9 +4,9 @@
 
 ## Last 1 Day
 
-> Agentic Blade Metrics — 2026-10-31 to 2026-11-01 (1 day)
+> Agentic Blade Metrics — 2026-11-01 to 2026-11-02 (1 day)
 
-- Timespan: Last 1 day (2026-10-31 to 2026-11-01)
+- Timespan: Last 1 day (2026-11-01 to 2026-11-02)
 
 ### Summary
 
@@ -46,9 +46,9 @@ Note: excludes all comments by `changeset-bot`, `github-actions`, `codesandbox-c
 
 ## Last 7 Days
 
-> Agentic Blade Metrics — 2026-10-25 to 2026-11-01 (7 days)
+> Agentic Blade Metrics — 2026-10-26 to 2026-11-02 (7 days)
 
-- Timespan: Last 7 days (2026-10-25 to 2026-11-01)
+- Timespan: Last 7 days (2026-10-26 to 2026-11-02)
 
 ### Summary
 
@@ -88,9 +88,9 @@ Note: excludes all comments by `changeset-bot`, `github-actions`, `codesandbox-c
 
 ## Last 30 Days
 
-> Agentic Blade Metrics — 2026-10-02 to 2026-11-01 (30 days)
+> Agentic Blade Metrics — 2026-10-03 to 2026-11-02 (30 days)
 
-- Timespan: Last 30 days (2026-10-02 to 2026-11-01)
+- Timespan: Last 30 days (2026-10-03 to 2026-11-02)
 
 ### Summary
 
